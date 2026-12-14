@@ -216,7 +216,18 @@
       <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
         <div class="card">
           <h3>sPLS Correlation Circle Plot</h3>
-          <div id="circle-plot" style="width: 100%; height: 480px;"></div>
+          <div class="control-panel" style="margin-bottom: 10px; padding: 0.6rem 0.9rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <label for="circle-label-mode" style="font-size: 0.85rem; font-weight: 600;">Gene Labels:</label>
+              <select id="circle-label-mode" style="font-size: 0.85rem; padding: 0.25rem 0.5rem;">
+                <option value="drivers" selected>Key Drivers (r &ge; 0.50)</option>
+                <option value="all">All 28 Genes (Staggered)</option>
+                <option value="clean">Clean (Hover Only)</option>
+              </select>
+            </div>
+            <span style="font-size: 0.78rem; color: var(--text-muted);">Hover any point for locus ID, pathway &amp; coordinates</span>
+          </div>
+          <div id="circle-plot" style="width: 100%; height: 540px;"></div>
         </div>
         <div class="card">
           <h3>Clustered Image Map (CIM) Cross-Correlations</h3>
